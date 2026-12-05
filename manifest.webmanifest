@@ -1,6 +1,6 @@
 {
-  "name": "顔アプリ(口を開けて、歯を撮る)",
-  "short_name": "顔アプリ",
+  "name": "歯の撮影(口を開けて、歯を撮る)",
+  "short_name": "歯の撮影",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#0f172a",
